@@ -3,14 +3,14 @@ import Link from "next/link";
 
 export default function Footer1() {
   const footerLinks = [
-    { text: "Tesla © 2025", href: "#Tesla" },
-    { text: "Privacy & Legal", href: "#Tesla" },
-    { text: "Vehicle Recalls", href: "#Tesla" },
-    { text: "Contact", href: "#Tesla" },
-    { text: "News", href: "#Tesla" },
-    { text: "Get Updates", href: "#Tesla" },
-    { text: "Locations", href: "#Tesla" },
-    { text: "Learn", href: "#Tesla" },
+    { text: "Tesla © 2025", href: "#" },
+    { text: "Privacy & Legal", href: "#" },
+    { text: "Vehicle Recalls", href: "#" },
+    { text: "Contact", href: "#" },
+    { text: "News", href: "#" },
+    { text: "Get Updates", href: "#" },
+    { text: "Locations", href: "#" },
+    { text: "Learn", href: "#" },
   ];
 
   return (
